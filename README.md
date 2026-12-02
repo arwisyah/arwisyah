@@ -6,7 +6,6 @@
 
 [![](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arwisyah)
 [![](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/arya.wira.syahdwinata)
-[![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arwisyah@gmail.com)
 
 ---
 
@@ -51,7 +50,6 @@ A Data Professional with Mathematics background and hands-on experience in data 
 ## 📬 Connect with Me
 
 - 🌐 **LinkedIn:** [linkedin.com/in/arwisyah](https://www.linkedin.com/in/arwisyah)
-- ✉️ **Email:** arwisyah@gmail.com
 
 ---
 
