@@ -41,9 +41,10 @@ A Data Professional with Mathematics background and hands-on experience in data 
 
 ## 📜 Certifications
 
+- **IBM Data Science Professional Certificate**
 - **Google Data Analytics Professional Certificate**
-- **Data Analyst Professional Academy** (Digital Talent Scolarship by KOMINFO)
 - **Data Scientist Professional Academy** (Digital Talent Scolarship by KOMINFO)
+- **Data Analyst Professional Academy** (Digital Talent Scolarship by KOMINFO)
 
 ---
 
